@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --color-primary: #0f172a;
+  --color-primary-foreground: #ffffff;
+  --color-accent: #0f766e;
+  --color-surface: #ffffff;
+  --color-muted: #64748b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family: var(--font-sans);
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: rgba(15, 23, 42, 0.15);
+    color: #0f172a;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer components {
+  .medifirst-card {
+    @apply rounded-[2rem] border border-slate-200 bg-white shadow-sm;
+  }
+
+  .medifirst-card-dark {
+    @apply rounded-[2rem] border border-slate-800 bg-slate-950 text-white shadow-2xl;
+  }
+
+  .medifirst-button {
+    @apply inline-flex items-center justify-center rounded-full px-4 py-3 text-sm font-semibold transition;
+  }
+
+  .medifirst-button-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-slate-950 px-4 py-3 text-sm font-semibold text-white transition hover:bg-slate-800;
+  }
+
+  .medifirst-button-soft {
+    @apply inline-flex items-center justify-center rounded-full border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50;
+  }
+
+  .medifirst-input {
+    @apply w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none transition focus:border-slate-400;
+  }
+}
+
+.leaflet-container {
+  border-radius: 1.5rem;
+}
+
+.rural-mode button,
+.rural-mode input,
+.rural-mode select,
+.rural-mode textarea {
+  font-size: 1.05rem !important;
+}
+
+.rural-mode button {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.rural-mode input,
+.rural-mode select,
+.rural-mode textarea {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}

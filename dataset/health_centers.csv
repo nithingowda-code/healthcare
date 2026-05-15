@@ -1,0 +1,18 @@
+name,type,phone,address,latitude,longitude
+"Northside Community Health Center","PHC","+1-212-555-0142","1200 Riverside Drive, New York, NY, USA",40.8200,-73.9620
+"Lakeside Family Clinic","Clinic","+1-312-555-0188","455 Westwood Ave, Chicago, IL, USA",41.8916,-87.6237
+"Sunrise Rural Health Post","PHC","+1-972-555-0110","88 Prairie Lane, Dallas, TX, USA",32.7767,-96.7970
+"Bayview Medical Center","Hospital","+1-415-555-0166","18 Harbor Street, San Francisco, CA, USA",37.7749,-122.4194
+"Maple Street Urgent Care","Clinic","+1-213-555-0177","301 Maple Street, Los Angeles, CA, USA",34.0522,-118.2437
+"Greenfield Family Practice","Clinic","+1-404-555-0190","77 Greenfield Road, Atlanta, GA, USA",33.7490,-84.3880
+"Central District Hospital","Hospital","+91-11-5555-0101","Rajiv Chowk, New Delhi, India",28.6139,77.2090
+"MediCare Community PHC","PHC","+91-80-5555-0123","MG Road, Bengaluru, Karnataka, India",12.9716,77.5946
+"Coastal Health Unit","PHC","+91-44-5555-0145","Anna Salai, Chennai, Tamil Nadu, India",13.0827,80.2707
+"Harbor District Clinic","Clinic","+91-22-5555-0160","Marine Drive, Mumbai, Maharashtra, India",19.0760,72.8777
+"Riverbend Health Center","PHC","+91-33-5555-0174","Salt Lake, Kolkata, West Bengal, India",22.5726,88.3639
+"Sunflower Rural Clinic","Clinic","+91-80-5555-0199","Whitefield, Bengaluru, Karnataka, India",12.9698,77.7500
+"Valley Care Center","Clinic","+1-602-555-0133","500 Desert Avenue, Phoenix, AZ, USA",33.4484,-112.0740
+"Metro Emergency Care","Hospital","+1-202-555-0148","14 Capital Street, Washington, DC, USA",38.9072,-77.0369
+"Kerala Family Health Hub","PHC","+91-484-555-0135","Kochi Bypass, Kerala, India",9.9312,76.2673
+"Village Wellness Point","PHC","+91-987-555-0182","Market Road, Jaipur, Rajasthan, India",26.9124,75.7873
+

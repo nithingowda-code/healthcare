@@ -1,0 +1,2 @@
+"""Blueprints for MediFirst routes."""
+
